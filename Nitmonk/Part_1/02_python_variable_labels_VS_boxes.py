@@ -12,3 +12,21 @@ age = 25
 
 print(name)
 print(age)
+
+# ==============================================================================================
+# ==============================================================================================
+# ==============================================================================================
+
+"""
+Variables are more like labels than boxes
+
+Imagine a library book with a sticker saying [Book A]. 
+[The sticker is a label] that helps you identify the book. The sticker is not the book itself.
+
+Similarly:
+"""
+
+city = "Hisar"
+city = "Delhi" 
+
+print(city) # Now city refers to "Delhi" instead of "Hisar".
