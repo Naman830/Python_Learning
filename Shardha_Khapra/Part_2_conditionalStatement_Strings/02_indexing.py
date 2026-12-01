@@ -8,7 +8,8 @@ print(ch)
 
 # Slicing:- accesing part of a string
 # str[starting_index : ending_index] and ending index is not included
-# Positive slicing
+
+# POSITIVE SLICING
 slicing = "Naman Singla"
 print(slicing[0 : 5])
 
@@ -18,3 +19,8 @@ print(slicing[6 : ])
 
 # for starting index 
 print(slicing[ : 5])
+
+# NEGATIVE SLICING
+# start from -1 and getting -2 -3 -4 for getting backward
+negativeSlicing = "Apple"
+print(negativeSlicing[-5 : -2])
