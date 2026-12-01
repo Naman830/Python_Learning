@@ -18,3 +18,5 @@ elif(light == "red"):
     print("don't move")
 else:
     print("There is no such light enter correct light")
+
+# there is a nesting concept we can write condition in condition statement which help in writing proggrams
